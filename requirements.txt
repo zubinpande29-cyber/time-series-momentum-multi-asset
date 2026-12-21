@@ -1,0 +1,5 @@
+matplotlib
+numpy
+pandas
+statsmodels
+# optional, only to refresh cached data: yfinance
